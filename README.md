@@ -16,6 +16,7 @@ This repository contains a collection of image processing algorithms written in 
 * Resize (Nearest Neighbour, Linear, Catmull-Rom, Lanczos)
 * Effects (Pixelate, Sepia, Emboss, Sharpen, Invert)
 * Transform (Rotate)
+* Destripe (SuppressStripesGray, SuppressStripesRGBA - periodic stripe suppression preserving local edges, size, alpha and bounds)
 
 ## Install
 ```bash
