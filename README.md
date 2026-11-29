@@ -13,6 +13,7 @@ This repository contains a collection of image processing algorithms written in 
 * Convolution
 * Blur (Average - Box, Gaussian)
 * Edge detection (Sobel, Laplacian, Canny)
+* Contour tracing (FindContours - closed contours, holes, nesting hierarchy, 4/8 connectivity)
 * Resize (Nearest Neighbour, Linear, Catmull-Rom, Lanczos)
 * Effects (Pixelate, Sepia, Emboss, Sharpen, Invert)
 * Transform (Rotate)
