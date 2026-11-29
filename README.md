@@ -7,7 +7,7 @@ This repository contains a collection of image processing algorithms written in 
 ## Currently supported
 * IO (ImreadGray, ImreadGray16, ImreadRGBA, ImreadRGBA64, Imwrite). Supported extensions: jpg, jpeg, png
 * Grayscale
-* Blend (AddScalarToGray, AddGray, AddGrayWeighted)
+* Blend (AddScalarToGray, AddGray, AddGrayWeighted, UnblendRGBA, UnblendNRGBA, UnblendRGBAImage, UnblendNRGBAImage)
 * Threshold (Binary, BinaryInv, Trunc, ToZero, ToZeroInv, Otsu)
 * Image padding (BorderConstant, BorderReplicate, BorderReflect)
 * Convolution
